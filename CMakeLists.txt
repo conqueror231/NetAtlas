@@ -30,6 +30,11 @@ set(PROJECT_SOURCES
 # Application target
 qt_add_executable(NetAtlas
     ${PROJECT_SOURCES}
+    src/ui/pages/dashboardpage.h src/ui/pages/dashboardpage.cpp src/ui/pages/dashboardpage.ui
+    src/ui/pages/welcomepage.h src/ui/pages/welcomepage.cpp src/ui/pages/welcomepage.ui
+    src/ui/pages/importpage.h src/ui/pages/importpage.cpp src/ui/pages/importpage.ui
+    src/ui/pages/inventorypage.h src/ui/pages/inventorypage.cpp src/ui/pages/inventorypage.ui
+    src/ui/pages/settingspage.h src/ui/pages/settingspage.cpp src/ui/pages/settingspage.ui
 )
 
 # Link dependencies
