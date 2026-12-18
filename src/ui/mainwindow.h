@@ -40,7 +40,6 @@ private slots:
 private:
     Ui::MainWindow *ui;
     QHash<PageType, QWidget*> m_pages;
-    class QStackedWidget * stackedWidgetMain;
 
     void registerPage(PageType pType, QWidget * widgetPtr);
 };

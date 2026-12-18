@@ -14,8 +14,6 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
-    stackedWidgetMain = ui->stackedWidgetMain;
-
 
 
 
@@ -27,7 +25,7 @@ MainWindow::MainWindow(QWidget *parent)
     registerPage(PageType::Inventory, new InventoryPage());
 
 
-    stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Welcome));
+    ui->stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Welcome));
 
 }
 
@@ -38,18 +36,18 @@ MainWindow::~MainWindow()
 
 void MainWindow::registerPage(PageType pType, QWidget * widgetPtr){
     m_pages.insert(pType, widgetPtr);
-    stackedWidgetMain->addWidget(m_pages.value(pType));
+    ui->stackedWidgetMain->addWidget(widgetPtr);
 }
 
 void MainWindow::on_welcomeBtn_clicked()
 {
-    stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Welcome));
+    ui->stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Welcome));
 }
 
 
 void MainWindow::on_dashboardBtn_clicked()
 {
-    stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Dashboard));
+     ui->stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Dashboard));
 
 }
 
@@ -57,21 +55,21 @@ void MainWindow::on_dashboardBtn_clicked()
 void MainWindow::on_importBtn_clicked()
 {
 
-    stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Import));
+     ui->stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Import));
 
 }
 
 
 void MainWindow::on_inventoryBtn_clicked()
 {
-    stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Inventory));
+     ui->stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Inventory));
 
 }
 
 
 void MainWindow::on_settingsBtn_clicked()
 {
-    stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Settings));
+     ui->stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Settings));
 
 }
 
