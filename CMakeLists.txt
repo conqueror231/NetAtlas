@@ -21,10 +21,10 @@ find_package(Qt6 REQUIRED COMPONENTS Widgets)
 
 # Project sources
 set(PROJECT_SOURCES
-    main.cpp
-    mainwindow.cpp
-    mainwindow.h
-    mainwindow.ui
+    src/main.cpp
+    src/ui/mainwindow.cpp
+    src/ui/mainwindow.h
+    src/ui/mainwindow.ui
 )
 
 # Application target
