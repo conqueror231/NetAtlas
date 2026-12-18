@@ -14,20 +14,17 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
-    m_pages.insert(PageType::Welcome,new WelcomePage());
-    m_pages.insert(PageType::Dashboard,new DashBoardPage());
-    m_pages.insert(PageType::Import,new ImportPage());
-    m_pages.insert(PageType::Settings,new SettingsPage());
-    m_pages.insert(PageType::Inventory,new InventoryPage());
-
-
-
     stackedWidgetMain = ui->stackedWidgetMain;
-    stackedWidgetMain->addWidget(m_pages.value(PageType::Welcome));
-    stackedWidgetMain->addWidget(m_pages.value(PageType::Dashboard));
-    stackedWidgetMain->addWidget(m_pages.value(PageType::Import));
-    stackedWidgetMain->addWidget(m_pages.value(PageType::Settings));
-    stackedWidgetMain->addWidget(m_pages.value(PageType::Inventory));
+
+
+
+
+
+    registerPage(PageType::Welcome, new WelcomePage());
+    registerPage(PageType::Dashboard, new DashBoardPage());
+    registerPage(PageType::Import, new ImportPage());
+    registerPage(PageType::Settings, new SettingsPage());
+    registerPage(PageType::Inventory, new InventoryPage());
 
 
     stackedWidgetMain->setCurrentWidget(m_pages.value(PageType::Welcome));
@@ -37,6 +34,11 @@ MainWindow::MainWindow(QWidget *parent)
 MainWindow::~MainWindow()
 {
     delete ui;
+}
+
+void MainWindow::registerPage(PageType pType, QWidget * widgetPtr){
+    m_pages.insert(pType, widgetPtr);
+    stackedWidgetMain->addWidget(m_pages.value(pType));
 }
 
 void MainWindow::on_welcomeBtn_clicked()
