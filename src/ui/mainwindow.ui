@@ -61,7 +61,7 @@
        </property>
        <layout class="QVBoxLayout" name="verticalLayout">
         <item>
-         <widget class="QPushButton" name="pushButton">
+         <widget class="QPushButton" name="welcomeBtn">
           <property name="minimumSize">
            <size>
             <width>50</width>
@@ -69,12 +69,12 @@
            </size>
           </property>
           <property name="text">
-           <string>PushButton</string>
+           <string>Welcome</string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="QPushButton" name="pushButton_2">
+         <widget class="QPushButton" name="dashboardBtn">
           <property name="minimumSize">
            <size>
             <width>50</width>
@@ -82,12 +82,12 @@
            </size>
           </property>
           <property name="text">
-           <string>PushButton</string>
+           <string>Dashboard</string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="QPushButton" name="pushButton_5">
+         <widget class="QPushButton" name="importBtn">
           <property name="minimumSize">
            <size>
             <width>50</width>
@@ -95,12 +95,12 @@
            </size>
           </property>
           <property name="text">
-           <string>PushButton</string>
+           <string>Import</string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="QPushButton" name="pushButton_3">
+         <widget class="QPushButton" name="inventoryBtn">
           <property name="minimumSize">
            <size>
             <width>50</width>
@@ -108,12 +108,12 @@
            </size>
           </property>
           <property name="text">
-           <string>PushButton</string>
+           <string>Inventory </string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="QPushButton" name="pushButton_6">
+         <widget class="QPushButton" name="settingsBtn">
           <property name="minimumSize">
            <size>
             <width>50</width>
@@ -121,7 +121,7 @@
            </size>
           </property>
           <property name="text">
-           <string>PushButton</string>
+           <string>Settings</string>
           </property>
          </widget>
         </item>
@@ -286,7 +286,10 @@
      </widget>
     </item>
     <item>
-     <widget class="QWidget" name="widget" native="true"/>
+     <widget class="QStackedWidget" name="stackedWidgetMain">
+      <widget class="QWidget" name="page"/>
+      <widget class="QWidget" name="page_2"/>
+     </widget>
     </item>
    </layout>
   </widget>
