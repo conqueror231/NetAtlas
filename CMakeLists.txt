@@ -35,6 +35,8 @@ qt_add_executable(NetAtlas
     src/ui/pages/importpage.h src/ui/pages/importpage.cpp src/ui/pages/importpage.ui
     src/ui/pages/inventorypage.h src/ui/pages/inventorypage.cpp src/ui/pages/inventorypage.ui
     src/ui/pages/settingspage.h src/ui/pages/settingspage.cpp src/ui/pages/settingspage.ui
+    src/ui/widgets/import/singleimportwidget.h src/ui/widgets/import/singleimportwidget.cpp src/ui/widgets/import/singleimportwidget.ui
+    src/ui/widgets/import/bulkimportwidget.h src/ui/widgets/import/bulkimportwidget.cpp src/ui/widgets/import/bulkimportwidget.ui
 )
 
 # Link dependencies
